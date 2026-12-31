@@ -1,9 +1,11 @@
 # Team Availability Tracker
 
 ## Project Description
+
 The Team Availability Tracker is a web application built using Python Flask, SQLite, HTML, CSS, and JavaScript. It helps users view team members and manage their availability status.
 
 ## Features
+
 - Displays team members with their names and roles.
 - Shows available and unavailable members.
 - Updates availability using checkboxes.
@@ -13,6 +15,7 @@ The Team Availability Tracker is a web application built using Python Flask, SQL
 - Responsive layout for desktop and mobile screens.
 
 ## Technologies Used
+
 - Python
 - Flask
 - SQLite
@@ -21,6 +24,7 @@ The Team Availability Tracker is a web application built using Python Flask, SQL
 - JavaScript
 
 ## Project Structure
+
 - `app.py` – Flask backend and API routes.
 - `members.json` – Sample team member data.
 - `team.db` – SQLite database.
@@ -51,10 +55,12 @@ Open this address in your browser:
 `http://127.0.0.1:5000`
 
 ## API Endpoints
+
 - `GET /members` – Retrieves all team members.
 - `PATCH /members/<id>` – Updates a member's availability.
 
 ## Testing
+
 - Availability changes are saved in SQLite.
 - Refreshing the page preserves saved availability.
 - Failed update requests display an error and revert the checkbox.
