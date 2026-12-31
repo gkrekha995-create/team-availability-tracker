@@ -60,4 +60,6 @@ Open this address in your browser:
 - Failed update requests display an error and revert the checkbox.
 
 ## Screenshots
-Add desktop and mobile dashboard screenshots here before submission
+
+### Desktop Dashboard
+![Team Availability Tracker Desktop](desktop.png)
