@@ -71,6 +71,3 @@ Open this address in your browser:
 
 ![Team Availability Tracker Desktop](desktop.png)
 
-### Mobile Dashboard
-
-![Team Availability Tracker Mobile](mobile.png)
