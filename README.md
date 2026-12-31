@@ -68,6 +68,8 @@ Open this address in your browser:
 ## Screenshots
 
 ### Desktop Dashboard
-
 ![Team Availability Tracker Desktop](desktop.png)
+
+### Mobile Dashboard
+![Team Availability Tracker Mobile](mobile.png)
 
